@@ -1,0 +1,28 @@
+{
+  "gameName": "GRAFFDREAMSIM",
+  "tagline": "Street Art Simulation • Caps, Drips & Day/Night Walls",
+  "version": "1.1.0",
+  "executableName": "GRAFFDREAMSIM.exe",
+  "downloadUrl": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/download/V1.1.0/GRAFFDREAMSIM-V1.1.0.zip",
+  "packageSha256": "",
+  "packageSizeBytes": 0,
+  "releaseNotes": "Release V1.1.0 pubblicata su GitHub Releases.",
+  "communityLinks": [
+    {
+      "name": "GitHub Releases",
+      "url": "https://github.com/Dannoway/GRAFFDREAMSIM/releases",
+      "badge": "RELEASES"
+    },
+    {
+      "name": "Discord Community",
+      "url": "https://discord.com",
+      "badge": "CHAT"
+    },
+    {
+      "name": "YouTube Devlog",
+      "url": "https://youtube.com",
+      "badge": "DEVLOG"
+    }
+  ],
+  "files": []
+}

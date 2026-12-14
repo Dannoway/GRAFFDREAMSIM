@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "patch-1-1-0",
+      "title": "GRAFFDREAMSIM Patch 1.1.0 — Getto trasparente e resa cromatica",
+      "category": "Aggiornamento",
+      "date": "2026-12-14",
+      "summary": "Migliorata la trasparenza del getto particellare per non coprire il muro e sincronizzati i colori.",
+      "body": "Il getto ora combina nebbia leggera e nucleo calibrato in base al tappo selezionato, mantenendo chiara la visuale sul tratto in tempo reale.",
+      "url": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/tag/V1.1.0"
+    },
+    {
+      "id": "github-dist",
+      "title": "Aggiornamenti gratuiti via GitHub Releases",
+      "category": "Annuncio",
+      "date": "2026-12-10",
+      "summary": "Pubblica pacchetti ZIP e file manifest.json gratuitamente su GitHub Releases.",
+      "body": "Carica il pacchetto ZIP del gioco e il file manifest.json nella release GitHub, quindi inserisci l'URL raw o release asset nelle Impostazioni del launcher.",
+      "url": "https://github.com/Dannoway/GRAFFDREAMSIM"
+    }
+  ]
+}

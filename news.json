@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "patch-1-2-0",
+      "title": "GRAFFDREAMSIM Patch 1.2.0 — Restyling HUD & Ottimizzazioni",
+      "category": "Aggiornamento",
+      "date": "2026-12-20",
+      "summary": "HUD unificata su bomboletta, inventario e orologio con animazioni fade/slide e meno allocazioni.",
+      "body": "Aggiornati SprayCanController, GraffInventoryUI e DayNightCycleController con bordi sottili, barre a due toni, chiusura inventario con ESC, eventi giorno/notte e skybox runtime non distruttivo.",
+      "url": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/tag/V1.2.0"
+    },
+    {
       "id": "patch-1-1-0",
       "title": "GRAFFDREAMSIM Patch 1.1.0 — Getto trasparente e resa cromatica",
       "category": "Aggiornamento",

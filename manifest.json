@@ -4,7 +4,7 @@
   "version": "0.2",
   "executableName": "GRAFFDREAMSIM.exe",
   "downloadUrl": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/download/V1.2.0/GRAFFDREAMSIM-V0.2.zip",
-  "packageSha256": "INSERISCI_QUI_SHA256_MAIUSCOLO_DEL_ZIP",
+  "packageSha256": "",
   "packageSizeBytes": 0,
   "releaseNotes": "Patch 1.2.0 (0.2): restyling HUD scuro su SprayCanController, GraffInventoryUI e DayNightCycleController, banner con fade/slide, eventi ciclo giorno/notte e ottimizzazioni OnGUI.",
   "communityLinks": [

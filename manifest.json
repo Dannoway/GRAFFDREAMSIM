@@ -1,12 +1,12 @@
 {
   "gameName": "GRAFFDREAMSIM",
   "tagline": "Street Art Simulation • Caps, Drips & Day/Night Walls",
-  "version": "0.1",
+  "version": "0.2",
   "executableName": "GRAFFDREAMSIM.exe",
-  "downloadUrl": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/download/V1.1.0/GRAFFDREAMSIM-V0.1.zip",
-  "packageSha256": "",
+  "downloadUrl": "https://github.com/Dannoway/GRAFFDREAMSIM/releases/download/V1.2.0/GRAFFDREAMSIM-V0.2.zip",
+  "packageSha256": "INSERISCI_QUI_SHA256_MAIUSCOLO_DEL_ZIP",
   "packageSizeBytes": 0,
-  "releaseNotes": "Versione 0.1 di GRAFFDREAMSIM pronta per il lancio.",
+  "releaseNotes": "Patch 1.2.0 (0.2): restyling HUD scuro su SprayCanController, GraffInventoryUI e DayNightCycleController, banner con fade/slide, eventi ciclo giorno/notte e ottimizzazioni OnGUI.",
   "communityLinks": [
     {
       "name": "GitHub Releases",
